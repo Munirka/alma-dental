@@ -1,0 +1,1657 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Alma Dental — стоматология в Алматы</title>
+    <meta
+      name="description"
+      content="Современная стоматология в Алматы: консультация, диагностика, лечение и план восстановления зубов до начала работ."
+    />
+    <style>
+      :root {
+        --bg: #f6f8f7;
+        --text: #17201d;
+        --accent: #2fbf9b;
+        --accent-light: #dff7ef;
+        --muted: #6b7470;
+        --white: #ffffff;
+        --line: #e3e9e6;
+        --soft: #edf3f0;
+        --shadow: 0 22px 70px rgba(23, 32, 29, 0.09);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font-family:
+          Segoe UI,
+          Inter,
+          system-ui,
+          -apple-system,
+          BlinkMacSystemFont,
+          Arial,
+          sans-serif;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      button,
+      input,
+      select {
+        font: inherit;
+      }
+
+      .page {
+        min-height: 100vh;
+        overflow: hidden;
+      }
+
+      .container {
+        width: min(1240px, calc(100% - 48px));
+        margin: 0 auto;
+      }
+
+      .topbar {
+        display: flex;
+        justify-content: space-between;
+        gap: 18px;
+        padding: 16px 0 0;
+        color: var(--muted);
+        font-size: 15px;
+      }
+
+      .topbar-group {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 18px;
+      }
+
+      .topbar a {
+        color: var(--text);
+        font-weight: 700;
+      }
+
+      .header {
+        position: sticky;
+        top: 14px;
+        z-index: 20;
+        margin-top: 18px;
+      }
+
+      .nav {
+        display: grid;
+        grid-template-columns: auto 1fr auto;
+        align-items: center;
+        min-height: 78px;
+        padding: 12px 22px;
+        border: 1px solid rgba(227, 233, 230, 0.8);
+        border-radius: 40px;
+        background: rgba(255, 255, 255, 0.88);
+        backdrop-filter: blur(18px);
+        box-shadow: 0 16px 45px rgba(23, 32, 29, 0.05);
+      }
+
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+      }
+
+      .brand-mark {
+        display: grid;
+        place-items: center;
+        width: 48px;
+        height: 48px;
+        border-radius: 50%;
+        background: var(--accent);
+        color: var(--white);
+        font-size: 30px;
+        font-weight: 700;
+        line-height: 1;
+      }
+
+      .brand-name {
+        display: block;
+        font-size: 21px;
+        font-weight: 750;
+      }
+
+      .brand-caption {
+        display: block;
+        margin-top: 2px;
+        color: var(--muted);
+        font-size: 15px;
+      }
+
+      .nav-links {
+        display: flex;
+        justify-content: center;
+        gap: 32px;
+        color: var(--muted);
+        font-size: 16px;
+        font-weight: 650;
+      }
+
+      .nav-links a {
+        transition: color 0.18s ease;
+      }
+
+      .nav-links a:hover {
+        color: var(--text);
+      }
+
+      .button {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 60px;
+        padding: 0 28px;
+        border: 1.5px solid var(--accent);
+        border-radius: 999px;
+        background: var(--white);
+        color: var(--text);
+        font-weight: 750;
+        cursor: pointer;
+        transition:
+          transform 0.18s ease,
+          box-shadow 0.18s ease,
+          background 0.18s ease;
+      }
+
+      .button:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 14px 30px rgba(47, 191, 155, 0.18);
+      }
+
+      .button.primary {
+        border-color: var(--accent);
+        background: var(--accent);
+        color: var(--white);
+      }
+
+      .button.small {
+        min-height: 46px;
+        padding: 0 28px;
+      }
+
+      .icon-button {
+        display: inline-grid;
+        place-items: center;
+        width: 46px;
+        height: 46px;
+        border: 1px solid var(--line);
+        border-radius: 50%;
+        background: var(--white);
+        color: var(--text);
+        cursor: pointer;
+        transition:
+          transform 0.18s ease,
+          box-shadow 0.18s ease;
+      }
+
+      .icon-button:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 12px 26px rgba(23, 32, 29, 0.1);
+      }
+
+      .hero {
+        display: grid;
+        grid-template-columns: minmax(0, 1.02fr) minmax(420px, 0.98fr);
+        gap: 60px;
+        align-items: center;
+        padding: 70px 0 58px;
+      }
+
+      .eyebrow {
+        margin: 0 0 28px;
+        color: var(--accent);
+        font-size: 17px;
+        font-weight: 750;
+      }
+
+      h1,
+      h2,
+      h3,
+      p {
+        margin-top: 0;
+      }
+
+      h1 {
+        max-width: 710px;
+        margin-bottom: 30px;
+        font-size: clamp(48px, 5.2vw, 76px);
+        line-height: 1.12;
+        letter-spacing: 0;
+      }
+
+      h2 {
+        margin-bottom: 18px;
+        font-size: clamp(34px, 3.7vw, 54px);
+        line-height: 1.14;
+        letter-spacing: 0;
+      }
+
+      h3 {
+        margin-bottom: 12px;
+        font-size: 24px;
+        line-height: 1.18;
+        letter-spacing: 0;
+      }
+
+      .lead {
+        max-width: 670px;
+        margin-bottom: 30px;
+        color: var(--muted);
+        font-size: 23px;
+        line-height: 1.62;
+      }
+
+      .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 18px;
+        margin-bottom: 38px;
+      }
+
+      .trigger-list {
+        display: grid;
+        gap: 16px;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+        color: var(--text);
+        font-size: 19px;
+      }
+
+      .check-item {
+        display: flex;
+        align-items: flex-start;
+        gap: 14px;
+      }
+
+      .check {
+        position: relative;
+        flex: 0 0 auto;
+        width: 30px;
+        height: 30px;
+        margin-top: 1px;
+        border-radius: 50%;
+        background: var(--accent-light);
+      }
+
+      .check::after {
+        position: absolute;
+        left: 9px;
+        top: 5px;
+        width: 8px;
+        height: 14px;
+        border: solid var(--accent);
+        border-width: 0 3px 3px 0;
+        content: "";
+        transform: rotate(45deg);
+      }
+
+      .hero-media {
+        position: relative;
+        min-height: 650px;
+        overflow: hidden;
+        border-radius: 44px;
+        background: var(--white);
+        box-shadow: var(--shadow);
+      }
+
+      .hero-media img {
+        display: block;
+        width: 100%;
+        height: 650px;
+        object-fit: cover;
+        object-position: center;
+        border-radius: 44px;
+      }
+
+      .media-note {
+        position: absolute;
+        left: 42px;
+        right: 70px;
+        bottom: 42px;
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        padding: 22px 26px;
+        border-radius: 24px;
+        background: rgba(255, 255, 255, 0.92);
+        box-shadow: 0 18px 42px rgba(23, 32, 29, 0.12);
+      }
+
+      .media-note strong {
+        display: block;
+        margin-bottom: 4px;
+        font-size: 19px;
+      }
+
+      .media-note span {
+        color: var(--muted);
+        font-size: 16px;
+      }
+
+      .specialists-section {
+        padding: 0 0 74px;
+      }
+
+      .specialists-head {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 24px;
+        margin-bottom: 22px;
+      }
+
+      .specialists-head h2 {
+        max-width: 680px;
+        margin-bottom: 0;
+      }
+
+      .slider-controls {
+        display: flex;
+        gap: 10px;
+      }
+
+      .specialists-track {
+        display: grid;
+        grid-auto-columns: minmax(420px, 560px);
+        grid-auto-flow: column;
+        gap: 22px;
+        overflow-x: auto;
+        padding: 4px 2px 22px;
+        scroll-snap-type: x mandatory;
+        scrollbar-width: thin;
+      }
+
+      .specialist-card {
+        position: relative;
+        min-height: 390px;
+        overflow: hidden;
+        border-radius: 34px;
+        background: var(--white);
+        box-shadow: var(--shadow);
+        scroll-snap-align: start;
+      }
+
+      .specialist-card img {
+        display: block;
+        width: 100%;
+        height: 390px;
+        object-fit: cover;
+      }
+
+      .hero-media .slider-controls {
+        position: absolute;
+        top: 24px;
+        right: 24px;
+        z-index: 3;
+      }
+
+      .hero-media .specialists-track {
+        grid-auto-columns: 100%;
+        gap: 0;
+        height: 650px;
+        padding: 0;
+        border-radius: 44px;
+        scrollbar-width: none;
+      }
+
+      .hero-media .specialists-track::-webkit-scrollbar {
+        display: none;
+      }
+
+      .hero-media .specialist-card {
+        min-height: 650px;
+        height: 650px;
+        border-radius: 44px;
+        box-shadow: none;
+      }
+
+      .hero-media .specialist-card img {
+        height: 650px;
+      }
+
+      .hero-media .specialist-info {
+        left: 34px;
+        right: 34px;
+        bottom: 34px;
+        max-width: 350px;
+      }
+
+      .specialist-card::after {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(90deg, rgba(23, 32, 29, 0.62), rgba(23, 32, 29, 0.18) 46%, rgba(23, 32, 29, 0.02));
+        content: "";
+      }
+
+      .specialist-info {
+        position: absolute;
+        left: 28px;
+        right: 28px;
+        bottom: 28px;
+        z-index: 1;
+        max-width: 300px;
+        color: var(--white);
+      }
+
+      .specialist-info span {
+        display: inline-flex;
+        margin-bottom: 12px;
+        padding: 7px 12px;
+        border-radius: 999px;
+        background: rgba(223, 247, 239, 0.92);
+        color: var(--text);
+        font-size: 13px;
+        font-weight: 800;
+      }
+
+      .specialist-info h3 {
+        margin-bottom: 8px;
+        font-size: 30px;
+      }
+
+      .specialist-info p {
+        margin-bottom: 0;
+        color: rgba(255, 255, 255, 0.82);
+        line-height: 1.5;
+      }
+
+      .quick-contacts {
+        display: grid;
+        grid-template-columns: 1.4fr 1fr 1fr;
+        gap: 18px;
+        padding-bottom: 76px;
+      }
+
+      .contact-card,
+      .card {
+        border: 1px solid var(--line);
+        border-radius: 26px;
+        background: var(--white);
+        box-shadow: 0 18px 44px rgba(23, 32, 29, 0.055);
+      }
+
+      .contact-card {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 18px;
+        padding: 22px 26px;
+      }
+
+      .contact-card span {
+        display: block;
+        color: var(--muted);
+        font-size: 15px;
+      }
+
+      .contact-card strong {
+        display: block;
+        margin-top: 5px;
+        font-size: 18px;
+      }
+
+      .section {
+        padding: 34px 0 88px;
+      }
+
+      .section-head {
+        display: flex;
+        align-items: end;
+        justify-content: space-between;
+        gap: 30px;
+        margin-bottom: 30px;
+      }
+
+      .section-text {
+        max-width: 800px;
+        margin-bottom: 0;
+        color: var(--muted);
+        font-size: 19px;
+        line-height: 1.62;
+      }
+
+      .services-grid {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 22px;
+      }
+
+      .service-card {
+        min-height: 210px;
+        padding: 26px;
+        transition:
+          transform 0.18s ease,
+          box-shadow 0.18s ease;
+      }
+
+      .service-card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 24px 62px rgba(23, 32, 29, 0.1);
+      }
+
+      .icon-bubble {
+        display: grid;
+        place-items: center;
+        width: 58px;
+        height: 58px;
+        margin-bottom: 22px;
+        border-radius: 50%;
+        background: var(--accent-light);
+        color: var(--accent);
+        font-size: 26px;
+        font-weight: 750;
+      }
+
+      .icon-bubble svg,
+      .doctor-avatar svg,
+      .icon-button svg {
+        width: 28px;
+        height: 28px;
+        stroke: currentColor;
+        stroke-width: 1.9;
+        fill: none;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+
+      .icon-button svg {
+        width: 22px;
+        height: 22px;
+      }
+
+      .service-card p,
+      .doctor-card p,
+      .article-card p,
+      .clinic-card p {
+        margin-bottom: 0;
+        color: var(--muted);
+        font-size: 16px;
+        line-height: 1.58;
+      }
+
+      .service-link {
+        display: inline-flex;
+        margin-top: 18px;
+        color: var(--accent);
+        font-weight: 750;
+      }
+
+      .consult-strip {
+        display: grid;
+        grid-template-columns: 0.95fr 1.05fr;
+        gap: 42px;
+        align-items: center;
+        padding: 58px;
+        border-radius: 44px;
+        background: var(--text);
+        color: var(--white);
+      }
+
+      .consult-strip p {
+        color: rgba(255, 255, 255, 0.72);
+        font-size: 20px;
+        line-height: 1.62;
+      }
+
+      .consult-points {
+        display: grid;
+        gap: 16px;
+        margin: 28px 0 0;
+        padding: 0;
+        list-style: none;
+        color: rgba(255, 255, 255, 0.9);
+      }
+
+      .mini-form {
+        display: grid;
+        gap: 16px;
+        padding: 30px;
+        border-radius: 30px;
+        background: var(--white);
+        color: var(--text);
+      }
+
+      .field {
+        display: grid;
+        gap: 8px;
+      }
+
+      .field label {
+        color: var(--muted);
+        font-size: 14px;
+      }
+
+      .field input,
+      .field select {
+        width: 100%;
+        min-height: 58px;
+        padding: 0 18px;
+        border: 1px solid var(--line);
+        border-radius: 18px;
+        background: var(--bg);
+        color: var(--text);
+        outline: none;
+        transition:
+          border-color 0.18s ease,
+          box-shadow 0.18s ease;
+      }
+
+      .field input:focus,
+      .field select:focus {
+        border-color: var(--accent);
+        box-shadow: 0 0 0 4px rgba(47, 191, 155, 0.14);
+      }
+
+      .about-grid {
+        display: grid;
+        grid-template-columns: 0.95fr 1.05fr;
+        gap: 36px;
+        align-items: stretch;
+      }
+
+      .about-panel {
+        padding: 44px;
+        border-radius: 38px;
+        background: var(--accent-light);
+      }
+
+      .about-panel p {
+        color: var(--muted);
+        font-size: 19px;
+        line-height: 1.7;
+      }
+
+      .process-list {
+        display: grid;
+        gap: 18px;
+      }
+
+      .process-step {
+        display: grid;
+        grid-template-columns: 54px 1fr;
+        gap: 18px;
+        padding: 24px;
+      }
+
+      .step-number {
+        display: grid;
+        place-items: center;
+        width: 54px;
+        height: 54px;
+        border-radius: 18px;
+        background: var(--accent-light);
+        color: var(--accent);
+        font-weight: 800;
+      }
+
+      .trust-panel {
+        display: grid;
+        grid-template-columns: 1fr 290px;
+        gap: 54px;
+        align-items: center;
+        padding: 66px;
+        border-radius: 44px;
+        background: var(--accent-light);
+      }
+
+      .trust-list {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 26px 42px;
+        margin: 36px 0 0;
+        padding: 0;
+        list-style: none;
+        font-size: 20px;
+        line-height: 1.5;
+      }
+
+      .visit-card {
+        padding: 34px;
+        border-radius: 30px;
+        background: var(--white);
+      }
+
+      .visit-steps {
+        display: grid;
+        gap: 18px;
+        margin-top: 26px;
+      }
+
+      .visit-step {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        color: var(--muted);
+        font-size: 17px;
+      }
+
+      .visit-dot {
+        width: 24px;
+        height: 24px;
+        border-radius: 50%;
+        background: var(--accent);
+      }
+
+      .doctors-grid {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 22px;
+      }
+
+      .doctor-card {
+        padding: 26px;
+      }
+
+      .doctor-avatar {
+        display: grid;
+        place-items: center;
+        width: 76px;
+        height: 76px;
+        margin-bottom: 22px;
+        border-radius: 24px;
+        background: var(--soft);
+        color: var(--accent);
+        font-size: 30px;
+        font-weight: 800;
+      }
+
+      .clinic-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 22px;
+      }
+
+      .clinic-card {
+        padding: 28px;
+      }
+
+      .clinic-card .badge {
+        margin-bottom: 18px;
+      }
+
+      .map-placeholder {
+        overflow: hidden;
+        margin-top: 22px;
+        border: 1px solid var(--line);
+        border-radius: 34px;
+        background: var(--white);
+        box-shadow: 0 18px 44px rgba(23, 32, 29, 0.055);
+      }
+
+      .map-placeholder iframe {
+        display: block;
+        width: 100%;
+        height: 420px;
+        border: 0;
+      }
+
+      .map-fallback {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 18px;
+        padding: 20px 24px;
+        color: var(--muted);
+      }
+
+      .faq-list {
+        display: grid;
+        gap: 14px;
+      }
+
+      details {
+        padding: 24px 28px;
+        border: 1px solid var(--line);
+        border-radius: 24px;
+        background: var(--white);
+      }
+
+      summary {
+        cursor: pointer;
+        font-size: 20px;
+        font-weight: 750;
+      }
+
+      details p {
+        margin: 16px 0 0;
+        color: var(--muted);
+        line-height: 1.62;
+      }
+
+      .article-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 22px;
+      }
+
+      .article-card {
+        padding: 26px;
+      }
+
+      .article-card span {
+        display: block;
+        margin-bottom: 18px;
+        color: var(--accent);
+        font-weight: 750;
+      }
+
+      .cta-card {
+        display: grid;
+        grid-template-columns: 1fr minmax(360px, 520px);
+        gap: 60px;
+        align-items: center;
+        padding: 64px 66px;
+        border-radius: 42px;
+        background: var(--white);
+        box-shadow: var(--shadow);
+      }
+
+      .cta-copy p {
+        max-width: 560px;
+        color: var(--muted);
+        font-size: 20px;
+        line-height: 1.62;
+      }
+
+      .badge {
+        display: inline-flex;
+        align-items: center;
+        min-height: 34px;
+        padding: 0 18px;
+        border-radius: 999px;
+        background: var(--accent-light);
+        color: var(--text);
+        font-size: 14px;
+        font-weight: 700;
+      }
+
+      .form {
+        display: grid;
+        gap: 16px;
+      }
+
+      .form-message {
+        min-height: 24px;
+        color: var(--accent);
+        font-size: 15px;
+        font-weight: 750;
+      }
+
+      .footer {
+        padding: 48px 0;
+        border-top: 1px solid var(--line);
+      }
+
+      .footer-grid {
+        display: grid;
+        grid-template-columns: 1.1fr 0.8fr 0.8fr 0.9fr;
+        gap: 34px;
+        color: var(--muted);
+      }
+
+      .footer a,
+      .footer strong {
+        color: var(--text);
+      }
+
+      .footer-list {
+        display: grid;
+        gap: 10px;
+        margin: 14px 0 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      @media (max-width: 1120px) {
+        .services-grid,
+        .doctors-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        .nav-links {
+          gap: 20px;
+        }
+      }
+
+      @media (max-width: 980px) {
+        .topbar {
+          display: none;
+        }
+
+        .nav {
+          grid-template-columns: 1fr auto;
+          gap: 16px;
+        }
+
+        .nav-links {
+          display: none;
+        }
+
+        .hero,
+        .specialists-head,
+        .quick-contacts,
+        .consult-strip,
+        .about-grid,
+        .trust-panel,
+        .cta-card,
+        .footer-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .hero {
+          padding-top: 52px;
+        }
+
+        .hero-media,
+        .hero-media img,
+        .hero-media .specialists-track,
+        .hero-media .specialist-card,
+        .hero-media .specialist-card img {
+          min-height: 520px;
+          height: 520px;
+        }
+
+        .trust-list,
+        .clinic-grid,
+        .article-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      @media (max-width: 640px) {
+        .container {
+          width: min(100% - 28px, 1240px);
+        }
+
+        .header {
+          top: 10px;
+          margin-top: 12px;
+        }
+
+        .nav {
+          min-height: auto;
+          padding: 12px;
+          border-radius: 28px;
+        }
+
+        .brand-caption,
+        .button.small {
+          display: none;
+        }
+
+        .brand-mark {
+          width: 42px;
+          height: 42px;
+        }
+
+        h1 {
+          font-size: 42px;
+        }
+
+        .lead {
+          font-size: 19px;
+        }
+
+        .hero-actions .button {
+          width: 100%;
+        }
+
+        .hero-media,
+        .hero-media img,
+        .hero-media .specialists-track,
+        .hero-media .specialist-card,
+        .hero-media .specialist-card img {
+          min-height: 430px;
+          height: 430px;
+          border-radius: 30px;
+        }
+
+        .media-note {
+          left: 16px;
+          right: 16px;
+          bottom: 16px;
+          padding: 18px;
+        }
+
+        .specialists-head {
+          align-items: flex-start;
+        }
+
+        .specialists-track {
+          grid-auto-columns: minmax(290px, 86vw);
+        }
+
+        .specialist-card,
+        .specialist-card img {
+          min-height: 360px;
+          height: 360px;
+        }
+
+        .services-grid,
+        .doctors-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .section-head {
+          display: block;
+        }
+
+        .contact-card,
+        .service-card,
+        .consult-strip,
+        .about-panel,
+        .trust-panel,
+        .cta-card {
+          padding: 28px;
+          border-radius: 28px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page">
+      <div class="topbar container">
+        <div class="topbar-group">
+          <span>Алматы</span>
+          <span>Консультация, диагностика и план до лечения</span>
+        </div>
+        <div class="topbar-group">
+          <a href="#consultation">Онлайн-запись</a>
+          <a href="#clinics">Адрес и контакты</a>
+        </div>
+      </div>
+
+      <header class="header container">
+        <nav class="nav" aria-label="Основная навигация">
+          <a class="brand" href="#top" aria-label="Alma Dental">
+            <span class="brand-mark" aria-hidden="true">+</span>
+            <span>
+              <span class="brand-name">Alma Dental</span>
+              <span class="brand-caption">стоматология в Алматы</span>
+            </span>
+          </a>
+
+          <div class="nav-links">
+            <a href="#services">Услуги</a>
+            <a href="#consultation">Консультация</a>
+            <a href="#about">О клинике</a>
+            <a href="#doctors">Врачи</a>
+            <a href="#clinics">Контакты</a>
+          </div>
+
+          <a
+            class="button small"
+            href="https://wa.me/?text=%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D0%BA%D0%BE%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%86%D0%B8%D1%8E%20Alma%20Dental"
+            target="_blank"
+            rel="noreferrer"
+          >
+            WhatsApp запись
+          </a>
+        </nav>
+      </header>
+
+      <main id="top">
+        <section class="hero container" aria-labelledby="hero-title">
+          <div>
+            <p class="eyebrow">Современная стоматология в Алматы</p>
+            <h1 id="hero-title">Лечение зубов без стресса и непонятных цен</h1>
+            <p class="lead">
+              Консультация, диагностика, лечение и план восстановления зубов до
+              начала работ. Спокойно объясняем варианты и согласовываем стоимость.
+            </p>
+            <div class="hero-actions">
+              <a class="button primary" href="#consultation">Записаться на консультацию</a>
+              <a class="button" href="#services">Посмотреть услуги</a>
+            </div>
+            <ul class="trigger-list" aria-label="Преимущества">
+              <li class="check-item"><span class="check" aria-hidden="true"></span>План лечения до старта</li>
+              <li class="check-item"><span class="check" aria-hidden="true"></span>Врачи с опытом от 7 лет</li>
+              <li class="check-item"><span class="check" aria-hidden="true"></span>Удобная запись через WhatsApp</li>
+            </ul>
+          </div>
+
+          <div class="hero-media">
+            <div class="slider-controls" aria-label="Листать специалистов">
+              <button class="icon-button" type="button" data-slider-prev aria-label="Назад">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6" /></svg>
+              </button>
+              <button class="icon-button" type="button" data-slider-next aria-label="Вперёд">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6" /></svg>
+              </button>
+            </div>
+
+            <div class="specialists-track" id="specialists-track">
+              <article class="specialist-card">
+                <img src="assets/specialist-therapy.png" alt="Стоматолог-терапевт в кабинете Alma Dental" />
+                <div class="specialist-info">
+                  <span>Терапия</span>
+                  <h3>Специалист по лечению зубов</h3>
+                  <p>Кариес, боль, восстановление и спокойное объяснение плана.</p>
+                </div>
+              </article>
+              <article class="specialist-card">
+                <img src="assets/specialist-implant.png" alt="Имплантолог в кабинете Alma Dental" />
+                <div class="specialist-info">
+                  <span>Имплантация</span>
+                  <h3>Специалист по восстановлению зубов</h3>
+                  <p>Планирует этапы имплантации и объясняет стоимость заранее.</p>
+                </div>
+              </article>
+              <article class="specialist-card">
+                <img src="assets/specialist-ortho.png" alt="Ортодонт в кабинете Alma Dental" />
+                <div class="specialist-info">
+                  <span>Ортодонтия</span>
+                  <h3>Специалист по прикусу</h3>
+                  <p>Брекеты, элайнеры и понятная стратегия выравнивания.</p>
+                </div>
+              </article>
+              <article class="specialist-card">
+                <img src="assets/specialist-kids.png" alt="Детский стоматолог в кабинете Alma Dental" />
+                <div class="specialist-info">
+                  <span>Детский приём</span>
+                  <h3>Специалист для детей</h3>
+                  <p>Бережное знакомство с лечением без страха и давления.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="quick-contacts container" aria-label="Быстрые контакты">
+          <a class="contact-card" href="#consultation">
+            <span>
+              <span>Первый шаг</span>
+              <strong>Консультация и план лечения</strong>
+            </span>
+            <span aria-hidden="true">→</span>
+          </a>
+          <a class="contact-card" href="#clinics">
+            <span>
+              <span>Локация</span>
+              <strong>Алматы, мкр. Аксай 1А</strong>
+            </span>
+            <span aria-hidden="true">→</span>
+          </a>
+          <a class="contact-card" href="https://wa.me/?text=Alma%20Dental%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D1%8C" target="_blank" rel="noreferrer">
+            <span>
+              <span>Быстрая связь</span>
+              <strong>Написать в WhatsApp</strong>
+            </span>
+            <span aria-hidden="true">→</span>
+          </a>
+        </section>
+
+        <section class="section container" id="services" aria-labelledby="services-title">
+          <div class="section-head">
+            <div>
+              <h2 id="services-title">Услуги стоматологии</h2>
+              <p class="section-text">
+                Каталог сделали шире, как у большой клиники: пациент сразу видит
+                не только базовое лечение, но и диагностику, имплантацию,
+                ортодонтию и восстановление зубов.
+              </p>
+            </div>
+            <a class="button" href="#consultation">Подобрать услугу</a>
+          </div>
+
+          <div class="services-grid">
+            <article class="service-card card">
+              <span class="icon-bubble" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="5.5" /><path d="m15 15 4.5 4.5" /><path d="M8.5 10.5h4" /><path d="M10.5 8.5v4" /></svg>
+              </span>
+              <h3>Диагностика</h3>
+              <p>Осмотр, снимки и понятное объяснение, что происходит с зубами.</p>
+              <a class="service-link" href="#consultation">Записаться</a>
+            </article>
+            <article class="service-card card">
+              <span class="icon-bubble" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M7.5 4.5c1.5-1 3-.3 4.5.2 1.5-.5 3-1.2 4.5-.2 2.1 1.4 1.8 4.8.9 7.4-.8 2.5-1.8 7.1-3.8 7.1-1.2 0-1.1-3.8-2.1-3.8S11.1 19 9.9 19c-2 0-3-4.6-3.8-7.1-.9-2.6-1.2-6 .9-7.4Z" /><path d="M9.5 7.2c1.4.6 3.6.6 5 0" /></svg>
+              </span>
+              <h3>Лечение кариеса</h3>
+              <p>Аккуратно восстанавливаем зуб и объясняем каждый этап.</p>
+              <a class="service-link" href="#consultation">Записаться</a>
+            </article>
+            <article class="service-card card">
+              <span class="icon-bubble" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 3v18" /><path d="M3 12h18" /><path d="m5 5 14 14" /><path d="m19 5-14 14" /><circle cx="12" cy="12" r="2.2" /></svg>
+              </span>
+              <h3>Профессиональная чистка</h3>
+              <p>Гигиена, свежесть и рекомендации по домашнему уходу.</p>
+              <a class="service-link" href="#consultation">Записаться</a>
+            </article>
+            <article class="service-card card">
+              <span class="icon-bubble" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M10 4h4" /><path d="M11 4v16" /><path d="M13 4v16" /><path d="M9 8h6" /><path d="M9 12h6" /><path d="M9 16h6" /><path d="M8 20h8" /></svg>
+              </span>
+              <h3>Имплантация</h3>
+              <p>План восстановления зубов до начала процедур.</p>
+              <a class="service-link" href="#consultation">Записаться</a>
+            </article>
+            <article class="service-card card">
+              <span class="icon-bubble" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M6 11c0-4 2.5-7 6-7s6 3 6 7v7c0 1.1-.9 2-2 2H8c-1.1 0-2-.9-2-2v-7Z" /><path d="M8 12h8" /><path d="M8 16h8" /></svg>
+              </span>
+              <h3>Протезирование</h3>
+              <p>Коронки, вкладки и восстановление жевательной функции.</p>
+              <a class="service-link" href="#consultation">Записаться</a>
+            </article>
+            <article class="service-card card">
+              <span class="icon-bubble" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M5 8.5c1.6 2.4 4 3.6 7 3.6s5.4-1.2 7-3.6" /><path d="M6.5 13.5c2.4 2.1 8.6 2.1 11 0" /><path d="M8 10.2v4.6" /><path d="M12 11.1v4.5" /><path d="M16 10.2v4.6" /></svg>
+              </span>
+              <h3>Ортодонтия</h3>
+              <p>Консультация по прикусу и вариантам выравнивания.</p>
+              <a class="service-link" href="#consultation">Записаться</a>
+            </article>
+            <article class="service-card card">
+              <span class="icon-bubble" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="4" /><path d="M9 12h6" /><path d="M12 9v6" /></svg>
+              </span>
+              <h3>Эстетическая реставрация</h3>
+              <p>Естественный вид зубов без лишнего вмешательства.</p>
+              <a class="service-link" href="#consultation">Записаться</a>
+            </article>
+            <article class="service-card card">
+              <span class="icon-bubble" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M8 5c1.3-.9 2.7-.2 4 .2 1.3-.4 2.7-1.1 4-.2 1.8 1.2 1.6 4.2.8 6.4-.7 2.2-1.5 6.1-3.2 6.1-1 0-1-3.1-1.6-3.1s-.6 3.1-1.6 3.1c-1.7 0-2.5-3.9-3.2-6.1C6.4 9.2 6.2 6.2 8 5Z" /><path d="M9 9.4c1.6 1.2 4.4 1.2 6 0" /><path d="M18.2 6.8h2.3" /><path d="M19.3 5.7v2.3" /></svg>
+              </span>
+              <h3>Детская стоматология</h3>
+              <p>Спокойный прием и бережное знакомство с лечением.</p>
+              <a class="service-link" href="#consultation">Записаться</a>
+            </article>
+          </div>
+        </section>
+
+        <section class="section container" id="consultation" aria-labelledby="consult-title">
+          <div class="consult-strip">
+            <div>
+              <h2 id="consult-title">Консультация перед лечением</h2>
+              <p>
+                Врач осмотрит ситуацию, объяснит варианты лечения простым
+                языком и подготовит план со стоимостью до начала процедур.
+              </p>
+              <ul class="consult-points">
+                <li class="check-item"><span class="check" aria-hidden="true"></span>Можно выбрать направление обращения</li>
+                <li class="check-item"><span class="check" aria-hidden="true"></span>Администратор уточнит удобное время</li>
+                <li class="check-item"><span class="check" aria-hidden="true"></span>Без давления и навязанных решений</li>
+              </ul>
+            </div>
+
+            <form class="mini-form" id="lead-form">
+              <div class="field">
+                <label for="name">Имя</label>
+                <input id="name" name="name" type="text" autocomplete="name" placeholder="Имя" />
+              </div>
+              <div class="field">
+                <label for="phone">Телефон</label>
+                <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="Телефон" required />
+              </div>
+              <div class="field">
+                <label for="topic">Что беспокоит</label>
+                <select id="topic" name="topic">
+                  <option>Нужна консультация</option>
+                  <option>Болит зуб</option>
+                  <option>Хочу имплантацию</option>
+                  <option>Нужна чистка</option>
+                  <option>Детский прием</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="clinic">Клиника</label>
+                <select id="clinic" name="clinic">
+                  <option>Alma Dental, мкр. Аксай 1А</option>
+                  <option>Уточнить удобный адрес</option>
+                </select>
+              </div>
+              <button class="button primary" type="submit">Записаться на прием</button>
+              <div class="form-message" id="form-message" aria-live="polite"></div>
+            </form>
+          </div>
+        </section>
+
+        <section class="section container" id="about" aria-labelledby="about-title">
+          <div class="about-grid">
+            <div class="about-panel">
+              <p class="eyebrow">О клинике</p>
+              <h2 id="about-title">Медицинский минимализм без холодной больничной атмосферы</h2>
+              <p>
+                Alma Dental — концепт современной стоматологии, где пациент
+                сначала понимает диагноз, план и стоимость, а уже потом принимает
+                решение о лечении.
+              </p>
+              <p>
+                В интерфейсе сделали акцент на спокойствии: понятные услуги,
+                прозрачная запись, быстрый контакт и отсутствие пугающих деталей.
+              </p>
+              <a class="button primary" href="#consultation">Начать с консультации</a>
+            </div>
+
+            <div class="process-list" aria-label="Как проходит первый визит">
+              <article class="process-step card">
+                <span class="step-number">01</span>
+                <div>
+                  <h3>Заявка</h3>
+                  <p>Вы оставляете номер и кратко выбираете тему обращения.</p>
+                </div>
+              </article>
+              <article class="process-step card">
+                <span class="step-number">02</span>
+                <div>
+                  <h3>Диагностика</h3>
+                  <p>Врач смотрит ситуацию и объясняет, какие есть варианты.</p>
+                </div>
+              </article>
+              <article class="process-step card">
+                <span class="step-number">03</span>
+                <div>
+                  <h3>План</h3>
+                  <p>Вы получаете последовательность лечения и стоимость до старта.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="section container" id="trust" aria-labelledby="trust-title">
+          <div class="trust-panel">
+            <div>
+              <h2 id="trust-title">Почему пациентам спокойно</h2>
+              <ul class="trust-list">
+                <li class="check-item"><span class="check" aria-hidden="true"></span>Объясняем план лечения простым языком</li>
+                <li class="check-item"><span class="check" aria-hidden="true"></span>Согласовываем стоимость до начала процедур</li>
+                <li class="check-item"><span class="check" aria-hidden="true"></span>Работаем аккуратно и без давления</li>
+                <li class="check-item"><span class="check" aria-hidden="true"></span>Напоминаем о приёме заранее</li>
+              </ul>
+            </div>
+            <aside class="visit-card" aria-label="Первый визит">
+              <h3>Первый визит</h3>
+              <div class="visit-steps">
+                <div class="visit-step"><span class="visit-dot"></span>Запрос</div>
+                <div class="visit-step"><span class="visit-dot"></span>Консультация</div>
+                <div class="visit-step"><span class="visit-dot"></span>План</div>
+              </div>
+            </aside>
+          </div>
+        </section>
+
+        <section class="section container" id="doctors" aria-labelledby="doctors-title">
+          <div class="section-head">
+            <div>
+              <h2 id="doctors-title">Врачи по направлениям</h2>
+              <p class="section-text">
+                Вместо выдуманных имён — честные карточки направлений. Когда
+                будут реальные врачи и фото, этот блок легко заменить на команду.
+              </p>
+            </div>
+            <a class="button" href="#consultation">Подобрать врача</a>
+          </div>
+
+          <div class="doctors-grid">
+            <article class="doctor-card card">
+              <span class="doctor-avatar" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M7.5 4.5c1.5-1 3-.3 4.5.2 1.5-.5 3-1.2 4.5-.2 2.1 1.4 1.8 4.8.9 7.4-.8 2.5-1.8 7.1-3.8 7.1-1.2 0-1.1-3.8-2.1-3.8S11.1 19 9.9 19c-2 0-3-4.6-3.8-7.1-.9-2.6-1.2-6 .9-7.4Z" /><path d="M9 11h6" /></svg>
+              </span>
+              <h3>Терапевт</h3>
+              <p>Лечение кариеса, восстановление зубов и работа с болью.</p>
+            </article>
+            <article class="doctor-card card">
+              <span class="doctor-avatar" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M10 4h4" /><path d="M11 4v16" /><path d="M13 4v16" /><path d="M9 8h6" /><path d="M9 12h6" /><path d="M9 16h6" /><path d="M8 20h8" /></svg>
+              </span>
+              <h3>Имплантолог</h3>
+              <p>Планирование восстановления зубов и хирургический этап.</p>
+            </article>
+            <article class="doctor-card card">
+              <span class="doctor-avatar" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M5 8.5c1.6 2.4 4 3.6 7 3.6s5.4-1.2 7-3.6" /><path d="M6.5 13.5c2.4 2.1 8.6 2.1 11 0" /><path d="M8 10.2v4.6" /><path d="M12 11.1v4.5" /><path d="M16 10.2v4.6" /></svg>
+              </span>
+              <h3>Ортодонт</h3>
+              <p>Прикус, брекеты, элайнеры и долгосрочная эстетика улыбки.</p>
+            </article>
+            <article class="doctor-card card">
+              <span class="doctor-avatar" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M8 5c1.3-.9 2.7-.2 4 .2 1.3-.4 2.7-1.1 4-.2 1.8 1.2 1.6 4.2.8 6.4-.7 2.2-1.5 6.1-3.2 6.1-1 0-1-3.1-1.6-3.1s-.6 3.1-1.6 3.1c-1.7 0-2.5-3.9-3.2-6.1C6.4 9.2 6.2 6.2 8 5Z" /><path d="M9 9.4c1.6 1.2 4.4 1.2 6 0" /><path d="M18.2 6.8h2.3" /><path d="M19.3 5.7v2.3" /></svg>
+              </span>
+              <h3>Детский врач</h3>
+              <p>Спокойная адаптация и бережное лечение маленьких пациентов.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section container" id="clinics" aria-labelledby="clinics-title">
+          <div class="section-head">
+            <div>
+              <h2 id="clinics-title">Контакты и клиника</h2>
+              <p class="section-text">
+                Блок сделан как у полноценной сети: карточки адреса, времени и
+                связи. Реальные адрес и телефон можно подставить перед запуском.
+              </p>
+            </div>
+          </div>
+
+          <div class="clinic-grid">
+            <article class="clinic-card card">
+              <span class="badge">Адрес</span>
+              <h3>Алматы, мкр. Аксай 1А</h3>
+              <p>Локация указана по району. Точный корпус и вход можно добавить перед запуском.</p>
+            </article>
+            <article class="clinic-card card">
+              <span class="badge">Запись</span>
+              <h3>Через WhatsApp или форму</h3>
+              <p>Администратор уточнит задачу и предложит удобное время визита.</p>
+            </article>
+            <article class="clinic-card card">
+              <span class="badge">Ориентир</span>
+              <h3>План до лечения</h3>
+              <p>Пациент заранее понимает этапы, сроки и стоимость процедур.</p>
+            </article>
+          </div>
+
+          <div class="map-placeholder">
+            <iframe
+              title="2ГИС карта: Алматы, микрорайон Аксай 1А"
+              src="https://2gis.kz/almaty/search/%D0%90%D0%BA%D1%81%D0%B0%D0%B9-1%D0%90"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+            <div class="map-fallback">
+              <span>Если карта не отображается внутри прототипа, откройте район напрямую в 2ГИС.</span>
+              <a
+                class="button"
+                href="https://2gis.kz/almaty/search/%D0%90%D0%BA%D1%81%D0%B0%D0%B9-1%D0%90"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Открыть в 2ГИС
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <section class="section container" aria-labelledby="faq-title">
+          <div class="section-head">
+            <div>
+              <h2 id="faq-title">Частые вопросы</h2>
+              <p class="section-text">
+                Небольшой блок снимает сомнения перед заявкой и делает страницу
+                более похожей на готовый коммерческий сайт.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-list">
+            <details>
+              <summary>Можно сначала просто проконсультироваться?</summary>
+              <p>Да. Консультация нужна, чтобы понять ситуацию, варианты лечения и примерный план действий.</p>
+            </details>
+            <details>
+              <summary>Стоимость будет понятна до процедур?</summary>
+              <p>Да. Логика сайта построена вокруг согласования плана и стоимости до начала лечения.</p>
+            </details>
+            <details>
+              <summary>Можно записаться через WhatsApp?</summary>
+              <p>Да, кнопка WhatsApp уже встроена в прототип. Перед запуском нужно добавить реальный номер клиники.</p>
+            </details>
+          </div>
+        </section>
+
+        <section class="section container" aria-labelledby="articles-title">
+          <div class="section-head">
+            <div>
+              <h2 id="articles-title">Полезно знать</h2>
+              <p class="section-text">
+                Лёгкий контентный блок по мотивам раздела статей: помогает SEO и
+                удерживает пациента, но не перегружает первый экран.
+              </p>
+            </div>
+          </div>
+
+          <div class="article-grid">
+            <article class="article-card card">
+              <span>Диагностика</span>
+              <h3>Когда нужен снимок перед лечением</h3>
+              <p>Короткий материал о том, почему план начинается с диагностики.</p>
+            </article>
+            <article class="article-card card">
+              <span>Профилактика</span>
+              <h3>Как часто делать профессиональную чистку</h3>
+              <p>Объяснение простым языком без медицинского давления.</p>
+            </article>
+            <article class="article-card card">
+              <span>Восстановление</span>
+              <h3>Что выбрать: коронку, реставрацию или имплант</h3>
+              <p>Тема для будущей статьи, которая ведёт пациента к консультации.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section container" aria-labelledby="final-cta-title">
+          <div class="cta-card">
+            <div class="cta-copy">
+              <h2 id="final-cta-title">Не знаете, с чего начать?</h2>
+              <p>
+                Оставьте номер — администратор уточнит задачу и подберёт
+                удобное время консультации.
+              </p>
+              <span class="badge">Алматы • запись на консультацию</span>
+            </div>
+
+            <form class="form" id="lead-form-bottom">
+              <div class="field">
+                <label for="name-bottom">Имя</label>
+                <input id="name-bottom" name="name" type="text" autocomplete="name" placeholder="Имя" />
+              </div>
+              <div class="field">
+                <label for="phone-bottom">Телефон</label>
+                <input id="phone-bottom" name="phone" type="tel" autocomplete="tel" placeholder="Телефон" required />
+              </div>
+              <button class="button primary" type="submit">Получить консультацию</button>
+              <div class="form-message" id="form-message-bottom" aria-live="polite"></div>
+            </form>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer container">
+        <div class="footer-grid">
+          <div>
+            <a class="brand" href="#top" aria-label="Alma Dental">
+              <span class="brand-mark" aria-hidden="true">+</span>
+              <span>
+                <span class="brand-name">Alma Dental</span>
+                <span class="brand-caption">стоматология в Алматы</span>
+              </span>
+            </a>
+            <p class="section-text">
+              Лечение начинается с понятного диагноза, спокойного объяснения и
+              согласованного плана.
+            </p>
+          </div>
+          <div>
+            <strong>Услуги</strong>
+            <ul class="footer-list">
+              <li><a href="#services">Диагностика</a></li>
+              <li><a href="#services">Лечение кариеса</a></li>
+              <li><a href="#services">Имплантация</a></li>
+              <li><a href="#services">Ортодонтия</a></li>
+            </ul>
+          </div>
+          <div>
+            <strong>Навигация</strong>
+            <ul class="footer-list">
+              <li><a href="#about">О клинике</a></li>
+              <li><a href="#doctors">Врачи</a></li>
+              <li><a href="#clinics">Контакты</a></li>
+              <li><a href="#consultation">Запись</a></li>
+            </ul>
+          </div>
+          <div>
+            <strong>Контакты</strong>
+            <ul class="footer-list">
+              <li>Алматы, мкр. Аксай 1А</li>
+              <li><a href="https://wa.me/?text=Alma%20Dental%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D1%8C" target="_blank" rel="noreferrer">WhatsApp запись</a></li>
+              <li>Телефон и точный корпус добавляются перед запуском</li>
+            </ul>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script>
+      const specialistsTrack = document.getElementById("specialists-track");
+      const sliderPrev = document.querySelector("[data-slider-prev]");
+      const sliderNext = document.querySelector("[data-slider-next]");
+
+      function scrollSpecialists(direction) {
+        if (!specialistsTrack) return;
+        specialistsTrack.scrollBy({
+          left: direction * specialistsTrack.clientWidth,
+          behavior: "smooth",
+        });
+      }
+
+      sliderPrev?.addEventListener("click", () => scrollSpecialists(-1));
+      sliderNext?.addEventListener("click", () => scrollSpecialists(1));
+
+      function bindLeadForm(formId, messageId) {
+        const form = document.getElementById(formId);
+        const message = document.getElementById(messageId);
+
+        form.addEventListener("submit", (event) => {
+          event.preventDefault();
+          const phone = new FormData(form).get("phone");
+
+          if (!phone || String(phone).trim().length < 5) {
+            message.textContent = "Введите телефон, чтобы администратор мог связаться.";
+            return;
+          }
+
+          message.textContent = "Спасибо. Заявка принята в прототипе.";
+          form.reset();
+        });
+      }
+
+      bindLeadForm("lead-form", "form-message");
+      bindLeadForm("lead-form-bottom", "form-message-bottom");
+    </script>
+  </body>
+</html>
